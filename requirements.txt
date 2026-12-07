@@ -1,0 +1,8 @@
+openai
+pymupdf
+openai-agents
+fastapi
+uvicorn
+python-dotenv
+pymupdf4llm==2.1
+lancedb==0.41.0

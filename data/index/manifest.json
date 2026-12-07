@@ -1,0 +1,57 @@
+{
+  "extractor": "pymupdf4llm 2.1",
+  "chunking_strategy": "section_aware_v1",
+  "table_summaries": {
+    "model": "table-summary-v1:accounts/fireworks/models/deepseek-v4p1-flash",
+    "tables": 421,
+    "generated": 421,
+    "from_cache": 0,
+    "empty": 0
+  },
+  "embedding_model": "accounts/fireworks/models/qwen3-embedding-8b",
+  "embedding_dims": 1024,
+  "embedding_tokens": 472908,
+  "built_at": "2026-11-25T21:26:52+00:00",
+  "pipeline": [
+    "load_documents",
+    "extract_pages",
+    "remove_furniture",
+    "parse_blocks",
+    "merge_across_pages",
+    "build_section_tree",
+    "chunk",
+    "summarize_tables",
+    "contextualize",
+    "embed",
+    "write_index",
+    "report"
+  ],
+  "documents": {
+    "AAPL-FY2024": {
+      "file": "AAPL_FY2024_10-K.pdf",
+      "sha256": "9b7d14b629c8581933eada7016b2554510a9a37644f94949d583c420fe852d6f"
+    },
+    "AAPL-FY2025": {
+      "file": "AAPL_FY2025_10-K.pdf",
+      "sha256": "fc620dcf5046431d327eecd048af3377eb838a174d631260617822958ccef18b"
+    },
+    "GOOGL-FY2024": {
+      "file": "GOOGL_FY2024_10-K.pdf",
+      "sha256": "ea32b1be98c2b439897cfd2b336a20013c473cb21bb99efd5934aa917c378a95"
+    },
+    "GOOGL-FY2025": {
+      "file": "GOOGL_FY2025_10-K.pdf",
+      "sha256": "543f4b5aa59a32f85f42dbf96aa07ef8879767d466fbe8c95c099f25b2f72f76"
+    },
+    "MSFT-FY2024": {
+      "file": "MSFT_FY2024_10-K.pdf",
+      "sha256": "ff05905c6552e8361bae898e9d21eafea98c886146ad8bdc655b58b21a77b608"
+    },
+    "MSFT-FY2025": {
+      "file": "MSFT_FY2025_10-K.pdf",
+      "sha256": "a6251c929a1979ddde00c8db0e4481e401c5112bc46fdfa915264e8a55120df0"
+    }
+  },
+  "chunks": 1972,
+  "sections": 1629
+}

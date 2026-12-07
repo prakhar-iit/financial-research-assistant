@@ -1,0 +1,10 @@
+# Local only
+.venv/
+.env
+app_ui/node_modules/
+local_dev/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/
+*.zip
